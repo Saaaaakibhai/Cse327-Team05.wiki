@@ -1,4 +1,4 @@
-# Date/Location: 30-Mar-2024, Google Meet
+# Date/Location: 30-Mar-2024, Discord.
 # Information Updates/Reminders
 ### 
 * The next 6-8 weeks, we are going to work on a project.
