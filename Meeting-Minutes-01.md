@@ -1,4 +1,4 @@
-* **Date/Location:** 30-August-2023, Discord
+* **Date/Location:** 30-March-2024, Discord
 * **Attendees:** S. M. Mahedi Hasan (Smh), Tanzeem Haque (THq), Md Toufique Raihan(TrH), Md Arifuzzaman Arif(ArR) 
 * **Start Time:** 10:40 pm
 * **End Time:** 11:45 pm
