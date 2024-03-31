@@ -3,14 +3,14 @@
 * **Start Time:** 10:40 pm
 * **End Time:** 11:45 pm
 
-= Decisions
+=> Decisions
 =======
 
 * We decided to use Spring Boot, Java, H2Console
 * Bootstrap & Html is selected for Framework.
 * For Documentation We'll use JavaDoc.
 
-= Actions
+=> Actions
 =======
 
 * Created Trello board. 
