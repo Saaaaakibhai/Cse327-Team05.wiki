@@ -41,6 +41,6 @@
   <tr>
 	<td>Install all platform in Local Device</td>
 	<td>Smh, THq, TrH, ArR</td>
-	<td>01/04/2024</td>
+	<td>31/03/2024</td>
   </tr>
 </table>
