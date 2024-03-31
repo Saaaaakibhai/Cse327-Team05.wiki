@@ -38,4 +38,9 @@
 	<td>ArR, THq</td>
 	<td>08/04/2024</td>
   </tr>
+  <tr>
+	<td>Install all platform in Local Device</td>
+	<td>Smh, THq, TrH, ArR</td>
+	<td>01/04/2024</td>
+  </tr>
 </table>
