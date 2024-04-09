@@ -153,15 +153,48 @@ Opera, Firefox etc.)
 
 ### 3.1 Functional Requirements
 
-1. As a customer
+**1.** As a customer
 
 I want to view the menu
 
 so that, I can decide what to order.
 
-Confirmation :
+**Confirmation :**
 
 • Customer will click on the “Shop” page and view the menu
+
+**2.** As a customer
+
+I want to add items to my cart
+
+so that, I can easily keep track of the products I intend to purchase.
+
+**Confirmation :**
+
+• Customers will receive a confirmation message after selecting an
+item, indicating successful addition to the cart.
+
+• Customers can view the cart icon to see the quantity of items selected in
+the cart.
+
+• Customers can increase or decrease the quantity of items selected.
+
+**3.** As a customer
+I want to proceed to checkout after selecting all the items
+so that, I can review my order and provide the necessary information for delivery
+and payment.
+
+**Confirmation :**
+
+• Customers will be presented with a summary of selected items and their total
+cost upon clicking the "Checkout" button.
+
+• Customers have to provide shipping and payment information.
+
+• Customers can cancel the checkout and go back to view the cart.
+
+• Customers will see an order confirmation screen displaying all the relevant
+details upon successful checkout.
 
 
 
