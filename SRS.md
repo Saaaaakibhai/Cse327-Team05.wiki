@@ -114,6 +114,60 @@ The users of this online cake ordering portal will be of the following types:
 
   ○ Will receive orders and mark them as ongoing or done
 
+## 2.2 User Needs
+
+Visitors who are visiting the website for the first time will want to be able to see the product
+catalog of Cake Studio. They will need to properly browse through the catalog and sort by their
+preferences, such as weight, flavor, anniversary cakes etc. To place an order, however, they will
+need to register an account, which they can by signing up through the sign up page or by Google
+Authentication. Registered users will be able to reorder cakes they previously ordered.. Admins
+will be able to update all aspects of the website (cake prices, new cakes, remove cakes), and they
+can view and accept customer orders.
+
+## 2.3 Operating Environment
+
+As the software is web-based, it will work on any device that supports web browsing.
+Platform: Java, Spring Boot, Bootstrap
+Database: H2 Console Database
+
+## 2.4 Constraints
+
+● The system must work on all HTML5 supported web browsers (Chrome, Edge,
+Opera, Firefox etc.)
+
+● The project needs to be developed within a two-month time frame.
+
+## 2.5 Assumptions
+
+● Users can understand the English Language.
+
+● Users have a stable internet connection.
+
+● Users have a device to access the website.
+
+● Users are familiar with web browsing.
+
+# Chapter 3
+
+## Requirements
+
+### 3.1 Functional Requirements
+
+1. As a customer
+I want to view the menu
+so that, I can decide what to order.
+
+Confirmation :
+
+• Customer will click on the “Shop” page and view the menu
+
+
+
+
+
+
+
+
 
 
 
