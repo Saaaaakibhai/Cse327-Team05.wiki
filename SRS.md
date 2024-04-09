@@ -18,3 +18,11 @@ Md. Arifuzzaman Arif (2111593642)
 # Chapter 1
 
 ## Introduction
+
+The demand for customized and high-quality cakes continues to grow in Dhaka, as the occasions
+for celebration and joy are never ending. Cakes are a delectable way to bring about sweetness
+into a joyous occasion. So to bring convenience to the celebration of any special occasion, it is
+essential to build a system through which a customer can easily and conveniently order their
+desired cake. This document specifies the functionalities, requirements and constraints of such a
+system that aims to improve the daily operations of Cake Studio, a bakery that sells a variety of
+cakes and sweet goods.
