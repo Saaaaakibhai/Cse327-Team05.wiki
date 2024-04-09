@@ -1,7 +1,7 @@
 # Documentation Tool: JavaDoc
 ## Documentation Process:
 > Step by step guideline (Link Given):
-> 1. Link: [Install IntellijIDEA + Java JDk for Getting JavaDoc](https://youtu.be/fAQB556HtiI?si=1fZ8G3sBkdY9BuoC)
+> 1. Link: [Install IntellijIDEA + Java JDk for Getting JavaDoc](https://youtu.be/viNG3VVnzFE?si=t1xyc-DQLA2_Kw_3)
 > 2. For More Info: [Getting Idea of JavaDoc From Official Website](https://www.baeldung.com/javadoc)
 ***
 ## Using JavaDoc:
