@@ -279,8 +279,16 @@ so that, I can prepare the received orders of the customers.
 • The System must handle all the expected and unexpected errors in ways
 that prevent data loss and long maintenance breaks.
 
+### Appendices
 
+## Appendix A
 
+### Glossary:
+
+**SRS:** A software requirements specification (SRS) is a description of a software system to
+be developed. The software requirements specification lays out functional and
+non-functional requirements, and it may include a set of use cases that describe user
+interactions that the software must provide to the user for perfect interaction.
 
 
 
