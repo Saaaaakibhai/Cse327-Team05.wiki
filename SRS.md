@@ -26,3 +26,14 @@ essential to build a system through which a customer can easily and conveniently
 desired cake. This document specifies the functionalities, requirements and constraints of such a
 system that aims to improve the daily operations of Cake Studio, a bakery that sells a variety of
 cakes and sweet goods.
+
+### 1.1 Purpose
+
+The purpose of this system is to provide a portal for customers to easily order their desired cakes
+for any occasion. It will also streamline order management for Cake Studio and help organize
+their daily operations. Cake Studio staff will be able to easily track and take care of orders, and
+customers can order from the convenience of their own home instead of having to come to a
+shop.
+
+### 1.2 Intended Audience
+
