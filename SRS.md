@@ -57,17 +57,22 @@ customers.
 ● Product Catalog: A user-friendly browsing experience for cakes categorized by flavor,
 occasion and size. Each cake listing will include high-quality images, detailed
 descriptions, and prices.
+
 ● Ordering System: A seamless online ordering process where users can add cakes to a
 shopping cart, choose delivery or pickup options, and securely enter payment
 information to complete their purchase.
+
 ● Content Management System (CMS): A user-friendly backend system for the Admin
 to manage the website content (cake descriptions, images, prices, etc.).
 
 ### 1.5 Risk Definition
 
 ● Difficulty in integrating with a secure payment processing gateway.
+
 ● Limited adoption of the online ordering system by customers, resulting in lower
 than expected sales.
+
 ● Scope creep (adding features beyond the initial scope) that could delay completion
 or increase costs.
+
 ● Issues with website performance across various devices.
