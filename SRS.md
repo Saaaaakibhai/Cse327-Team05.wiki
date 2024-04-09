@@ -196,6 +196,89 @@ cost upon clicking the "Checkout" button.
 • Customers will see an order confirmation screen displaying all the relevant
 details upon successful checkout.
 
+**4.** As a customer
+
+I want to Sign up and Login to the system
+
+so that, I can order the items that are available to our system.
+
+**Confirmation:**
+
+• Customers will be presented with a register page, to Sign up their
+information in our system. And the information will be saved into our database
+for further checking.
+
+• Customers have to provide correct information to login to our
+system. So that they can be processed to the ordering stage.
+
+**5.** As an administrator
+
+I want to add items in the menu
+
+so that, it attracts more customers.
+
+**Confirmation:**
+
+• Manager will receive confirmation that the item has been added to the menu.
+
+**6.** As an administrator
+
+I want to delete items in the menu
+so that, I can remove the worstly selled items from the menu
+
+**Confirmation:**
+
+• Manager will receive confirmation that the item has been added to the menu.
+
+**7.** As an administrator
+
+I want to edit items in the menu
+
+so that, can update the items on the menu.
+
+**Confirmation:**
+
+• Manager will click on the "Edit Menu"
+
+• Manager will be able to update the item price, name and picture
+
+**8.** As an administrator
+
+I want to view received orders
+
+so that, I can prepare the received orders of the customers.
+
+**Confirmation :**
+
+• Admin will receive a notification whenever an order is placed.
+
+• Admin can view the orders that the customers have placed.
+
+## 3.2 Non Functional Requirements
+
+## Performance Requirements:
+
+• The system will be able to handle large traffic without crashing.
+
+• Response time per feature will be less than 5 seconds.
+
+## Security Requirements:
+
+• Databases must be secure to use.
+
+• Data of the customers/employees must not be vulnerable to data theft.
+
+## Safety Requirements:
+
+• System must not do any miscalculation while confirming orders.
+
+• System will not cause harm to human users.
+
+## Error Handling:
+
+• The System must handle all the expected and unexpected errors in ways
+that prevent data loss and long maintenance breaks.
+
 
 
 
