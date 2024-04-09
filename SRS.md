@@ -78,3 +78,52 @@ than expected sales.
 or increase costs.
 
 ● Issues with website performance across various devices.
+
+# Chapter 2
+
+## Overall Description
+
+The Cake Studio website will provide an easy access platform for users to conveniently order
+their desired cakes from the bakery’s delectable collection. They will be able to view the full
+catalog, place orders and complete the payment directly from the website. The website can also
+be used by admin, who will receive the orders, demarcate them as ongoing or completed, and
+they can also update the catalog by adding, removing or changing the prices of cakes. Admin can
+also declare discounts on cakes.
+
+## 2.1 User Classes and Characteristics:
+
+The users of this online cake ordering portal will be of the following types:
+
+● Registered User:
+
+  ○ Can view available products and sort by category/flavor
+
+  ○ Can add/remove products to cart
+
+  ○ Can place orders and make payments
+
+  ○ Can reorder previous orders
+
+● Admin:
+
+  ○ Can change/update/remove products and product details
+
+  ○ Has full access to the system
+
+  ○ Can put discounts on cakes
+
+  ○ Will receive orders and mark them as ongoing or done
+
+
+
+
+
+
+
+
+
+
+
+
+
+
