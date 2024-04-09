@@ -154,7 +154,9 @@ Opera, Firefox etc.)
 ### 3.1 Functional Requirements
 
 1. As a customer
+
 I want to view the menu
+
 so that, I can decide what to order.
 
 Confirmation :
