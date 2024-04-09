@@ -38,8 +38,10 @@ shop.
 ### 1.2 Intended Audience
 
 ● Young people who are familiar with web browsing and can order online.
+
 ● People in Dhaka city who cannot find the time to go to a physical store due to
 scheduling problems or traffic congestion
+
 ● People planning large events or parties and require centerpiece cakes
 
 ### 1.3 Intended Use
