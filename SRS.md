@@ -151,7 +151,7 @@ Opera, Firefox etc.)
 
 ## Requirements
 
-### 3.1 Functional Requirements
+## 3.1 Functional Requirements
 
 **1.** As a customer
 
@@ -254,7 +254,7 @@ so that, I can prepare the received orders of the customers.
 
 • Admin can view the orders that the customers have placed.
 
-### 3.2 Non Functional Requirements
+## 3.2 Non Functional Requirements
 
 ## Performance Requirements:
 
