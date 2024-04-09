@@ -37,3 +37,37 @@ shop.
 
 ### 1.2 Intended Audience
 
+● Young people who are familiar with web browsing and can order online.
+● People in Dhaka city who cannot find the time to go to a physical store due to
+scheduling problems or traffic congestion
+● People planning large events or parties and require centerpiece cakes
+
+### 1.3 Intended Use
+
+This SRS serves as a blueprint for developing the Cake Studio website. It outlines the
+functionalities, features, and constraints that will guide the website's creation. This document is
+intended to be used by developers of the website, designers, and Cake Studio personnel.
+Developers and designers can use the SRS to make sure that the features they create are
+consistent with the needs of the platform. The client can also provide feedback on the product
+using the SRS and help improve the website. This document will ensure a consistent development process that delivers a website that meets the needs of both Cake Studio and its
+customers.
+
+### 1.4 Product Scope
+
+● Product Catalog: A user-friendly browsing experience for cakes categorized by flavor,
+occasion and size. Each cake listing will include high-quality images, detailed
+descriptions, and prices.
+● Ordering System: A seamless online ordering process where users can add cakes to a
+shopping cart, choose delivery or pickup options, and securely enter payment
+information to complete their purchase.
+● Content Management System (CMS): A user-friendly backend system for the Admin
+to manage the website content (cake descriptions, images, prices, etc.).
+
+### 1.5 Risk Definition
+
+● Difficulty in integrating with a secure payment processing gateway.
+● Limited adoption of the online ordering system by customers, resulting in lower
+than expected sales.
+● Scope creep (adding features beyond the initial scope) that could delay completion
+or increase costs.
+● Issues with website performance across various devices.
