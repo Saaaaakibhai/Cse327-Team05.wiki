@@ -36,23 +36,23 @@
     <td>18/04/2024</td>
   </tr>
   <tr>
-   <td>UI Design</td>
+    <td>UI Design</td>
+    <td>ArR, THq</td>
+    <td>21/04/2024</td>
+  </tr>
+  <tr>
+   <td>Class Diagram</td>
    <td>ArR, THq</td>
    <td>21/04/2024</td>
   </tr>
-<tr>
-	td>Class Diagram</td>
-	<td>ArR, THq</td>
-	<td>21/04/2024</td>
+  <tr>
+    <td>Use Case Diagram</td>
+    <td>Smh, TrH</td>
+    <td>21/04/2024</td>
   </tr>
-<tr>
-	td>Use Case Diagram</td>
-	<td>Smh, TrH</td>
-	<td>21/04/2024</td>
-  </tr>
-<tr>
-	td>Extended Use Cases</td>
-	<td>Smh, TrH</td>
-	<td>21/04/2024</td>
+  <tr>
+    <td>Extended Use Cases</td>
+    <td>Smh, TrH</td>
+    <td>21/04/2024</td>
   </tr>
 </table>
