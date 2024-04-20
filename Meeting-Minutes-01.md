@@ -25,7 +25,7 @@
   </tr>
   <tr>
     <td>Research Coding Standard</td>
-    <td>Smh, TrH</td>
+    <td>Smh, ArR</td>
     <td>08/04/2024</td>
   </tr>
   <tr>
