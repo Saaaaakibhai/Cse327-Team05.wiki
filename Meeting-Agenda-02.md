@@ -9,8 +9,7 @@
 # Decisions Needed
  ### 
 1. Decide on the UI design.
- ###
-2. Decisions about the interaction diagrams.
+ ###2. Decisions about the interaction diagrams.
 # General Items
 ### 
 * Assign two members to create a Use Case Diagram.
