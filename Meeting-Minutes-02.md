@@ -36,11 +36,11 @@
     <td>18/04/2024</td>
   </tr>
   <tr>
-	<td>UI Design</td>
-	<td>ArR, THq</td>
-	<td>21/04/2024</td>
+   <td>UI Design</td>
+   <td>ArR, THq</td>
+   <td>21/04/2024</td>
   </tr>
-  <tr>
+<tr>
 	td>Class Diagram</td>
 	<td>ArR, THq</td>
 	<td>21/04/2024</td>
