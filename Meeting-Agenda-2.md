@@ -1,7 +1,7 @@
-# Date/Location: 18-Apr-2024, Discord.
+# ## ### ****# Date/Location: 18-Apr-2024, Discord.
 # Information Updates/Reminders
 ### 
-* The next few days, our focus will be on:
+ For the next few days, our focus will be on:
 * Developing a Use Case Diagram and Extended Use Cases.
 * Developing a Class Diagram.
 * Creating the initial UI Designs.
