@@ -1,14 +1,15 @@
 * **Date/Location:** 18-April-2024, Discord
 * **Attendees:** S. M. Mahedi Hasan (Smh), Tanzeem Haque (THq), Md Toufique Raihan(TrH), Md Arifuzzaman Arif(ArR) 
 * **Start Time:** 02:30 pm
-* **End Time:** 02:55 pm
+* **End Time:** 03:20 pm
 
 => Decisions
 =======
 
-* We decided to use Spring Boot, Java, H2Console
-* Bootstrap & Html is selected for Framework.
-* For Documentation We'll use JavaDoc.
+* Tools to use for diagram purposes.
+* Assignment of tasks for expanded use cases and class diagrams.
+* UI drafts by all members tools of their own convenience.
+
 
 => Actions
 =======
@@ -46,12 +47,12 @@
   </tr>
 <tr>
 	td>Use Case Diagram</td>
-	<td>Smh TrH</td>
+	<td>Smh, TrH</td>
 	<td>21/04/2024</td>
   </tr>
 <tr>
 	td>Extended Use Cases</td>
-	<td>Smh TrH</td>
+	<td>Smh, TrH</td>
 	<td>21/04/2024</td>
   </tr>
 </table>
