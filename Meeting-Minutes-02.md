@@ -1,7 +1,7 @@
-* **Date/Location:** 18-April-2024, Discord
+* **Date/Location:** 19-April-2024, Discord
 * **Attendees:** S. M. Mahedi Hasan (Smh), Tanzeem Haque (THq), Md Toufique Raihan(TrH), Md Arifuzzaman Arif(ArR) 
-* **Start Time:** 02:30 pm
-* **End Time:** 03:20 pm
+* **Start Time:** 03:00 pm
+* **End Time:** 04:00 pm
 
 => Decisions
 =======
