@@ -1,4 +1,4 @@
-### Date/Location: 18-Apr-2024, Discord.
+### Date/Location: 19-Apr-2024, Discord.
 # Information Updates/Reminders
 ### 
  For the next few days, our focus will be on:
