@@ -29,7 +29,7 @@
 
 ***
 
-## **Actor : **User
+## **Actor :** User
 
 ## **Scenario :**
 
@@ -82,7 +82,7 @@
 
 ***
 
-## **Actor : **User
+## **Actor :** User
 
 ## **Scenario :**
 
@@ -161,7 +161,7 @@
 
 ***
 
-## **Actor :**Admin
+## **Actor :** Admin
 
 ## **Scenario :** 
 
