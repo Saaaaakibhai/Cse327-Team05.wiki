@@ -50,7 +50,7 @@
 	2. Unsuccessful : Showing unavailable items.
 	3. Exception : We’re not available
 
-**# Use case name : My cart**
+# **Use case name : My cart**
 
 ***
 
@@ -78,7 +78,7 @@
 	2. Unsuccessful : Item not added to cart
 	3. Exception : Page loading
 
-**Use case name :** Checkout
+# **Use case name : Checkout**
 
 ***
 
@@ -105,7 +105,7 @@
 	2. Unsuccessful : Try again message
 	3. Exception : Stay in same page if possible
 
-**Use case name : **Add items in menu
+# **Use case name : Add items in menu**
 
 ***
 
@@ -131,7 +131,7 @@
 	2. Unsuccessful : will receive error message
 	3. Exception : Try again if possible
 
-**Use case name :** Delete items from menu
+# **Use case name : Delete items from menu**
 
 ***
 
@@ -157,7 +157,7 @@
 	2. Unsuccessful : will receive “failed” message
 	3. Exception : Try again if possible
 
-**Use case name :** Edit items in menu
+# **Use case name : Edit items in menu**
 
 ***
 
@@ -184,7 +184,7 @@
 	2. Unsuccessful : will receive an error message if information is not updated.
 	3. Exception : Try again if possible
 
-**Use case name :** View received order
+# **Use case name : View received order**
 
 ***
 
