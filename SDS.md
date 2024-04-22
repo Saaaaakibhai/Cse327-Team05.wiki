@@ -2,24 +2,24 @@
 
 ***
 
-**Actor :** User
+## **Actor :** User
 
-**Scenario : **
+## **Scenario : **
 
 1. Input user ID and password
 2. Check user ID and password
 3. Save ID and password
 
-**Exception : **
+## **Exception : **
 
 	1. Required page not found
 	2. No database connection
 
-**Precondition : **
+## **Precondition : **
 
 1. URL of login page from the website.
 
-**Post Condition : **
+## **Post Condition : **
 
 	1. Successful : Logging into system
 	2. Unsuccessful : Showing error message
@@ -29,22 +29,22 @@
 
 ***
 
-**Actor : **User
+## **Actor : **User
 
-**Scenario :** 
+## **Scenario :** 
 
 1. User can check available items in the menu 
 2. They can also see the price list of them
 
-**Exception : **
+## **Exception : **
 
 	1. Might show unavailable items on the menu
 	
-**Precondition : **
+## **Precondition : **
 
 1.Need to login to the website.
 
-**Post Condition : **
+## **Post Condition : **
 
 	1. Successful : Watching menu
 	2. Unsuccessful : Showing unavailable items.
@@ -54,7 +54,7 @@
 
 ***
 
-**Actor : **User
+## **Actor : **User
 
 **Scenario : **
 
