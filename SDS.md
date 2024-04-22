@@ -25,7 +25,7 @@ Use case name : User login to the system
 	2. Unsuccessful : Showing error message
 	3. Exception : Stay in same page if possible
 
-**Use case name : Menu**
+**Use case name :** Menu
 
 ***
 
