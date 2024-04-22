@@ -4,7 +4,7 @@
 
 ## **Actor :** User
 
-## **Scenario : **
+## **Scenario :**
 
 1. Input user ID and password
 2. Check user ID and password
