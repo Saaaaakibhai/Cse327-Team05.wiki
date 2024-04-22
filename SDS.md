@@ -50,7 +50,7 @@
 	2. Unsuccessful : Showing unavailable items.
 	3. Exception : We’re not available
 
-**Use case name :** My cart
+**# Use case name : My cart**
 
 ***
 
