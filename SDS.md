@@ -27,6 +27,8 @@ Use case name : User login to the system
 
 **Use case name : Menu**
 
+***
+
 **Actor : **User
 
 **Scenario :** 
@@ -49,6 +51,8 @@ Use case name : User login to the system
 	3. Exception : We’re not available
 
 **Use case name :** My cart
+
+***
 
 **Actor : **User
 
@@ -76,6 +80,8 @@ Use case name : User login to the system
 
 **Use case name :** Checkout
 
+***
+
 **Actor :** User
 
 **Scenario : **
@@ -101,6 +107,8 @@ Use case name : User login to the system
 
 **Use case name : **Add items in menu
 
+***
+
 **Actor :** Admin
 
 **Scenario :** 
@@ -124,6 +132,8 @@ Use case name : User login to the system
 	3. Exception : Try again if possible
 
 **Use case name :** Delete items from menu
+
+***
 
 **Actor :** Admin
 
@@ -149,6 +159,8 @@ Use case name : User login to the system
 
 **Use case name :** Edit items in menu
 
+***
+
 **Actor :** Admin
 
 **Scenario : **
@@ -173,6 +185,8 @@ Use case name : User login to the system
 	3. Exception : Try again if possible
 
 **Use case name :** View received order
+
+***
 
 **Actor :** Admin
 
