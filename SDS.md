@@ -201,7 +201,7 @@
 	1. Menu page not found
 	2. Not connected to the database
 
-## **Precondition : **
+##**Precondition : **
 
 1. Admin have to be logged in into the system as an administrator.
 
