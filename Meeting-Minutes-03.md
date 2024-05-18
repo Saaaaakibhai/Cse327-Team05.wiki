@@ -12,8 +12,6 @@
 => Actions
 =======
 
-* Complete Coding for each function.
-
 <table>
   <tr>
     <th>Action</th>
@@ -31,6 +29,8 @@
     <td>19/05/2024</td>
   </tr>
  <table>
+* Complete Coding for each function.
+
 <table>
 <tr>
     <th>Features</th>
