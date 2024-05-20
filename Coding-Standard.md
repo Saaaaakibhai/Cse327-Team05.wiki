@@ -4,6 +4,48 @@
 ## Introduction 
 Coding standards help ensure that code is consistent, readable, and maintainable across a project. We will follow the Java(SpringBoot) & HTML coding standards so that we all are able to understand the code while we will doing individually. A coding standard serves as a guideline for the entire team to follow in order to understand the code.
 ## Coding Standards (Java[SpringBoot]):
+## Class-Level Javadoc Comments:
+
+`/**`
+` * The AdminController class handles all admin-related HTTP requests.`
+` * It provides endpoints for managing categories and products.`
+` */ `
+## Method-Level Javadoc Comments:
+
+`/**`
+`* Handles the GET request for the admin home page.`
+`* @return the name of the admin home view`
+` */`
+## Consistent Naming Conventions: 
+`public static String uploadDir = System.getProperty("user.dir") + "/src/main/resources/static/productImages";`
+
+## Dependency Injection: 
+The `@Autowired` annotation is used to inject dependencies.<br> 
+`@Autowired`<br> 
+`CategoryService categoryService;`<br> 
+`@Autowired ` <br> 
+`ProductService productService;`
+## Request Mapping Annotations: 
+The use of `@GetMapping` and `@PostMapping` annotations to map HTTP requests to specific handler methods is evident. 
+
+`@GetMapping("/admin")`<br> 
+`public String adminHome() {` <br> 
+  `  return "adminHome";` <br> 
+`}`
+## Use of Model Attribute: 
+The code uses `@ModelAttribute` and Model to pass data between the controller and the view, adhering to the `MVC` pattern.
+
+`@GetMapping("/admin/categories")`<br>
+`public String getCat(Model model) {`<br> 
+   ` model.addAttribute("categories", categoryService.getAllCategory());`<br> 
+   ` return "categories";`<br> 
+`}`
+## Error Handling and Redirects:
+The code includes basic error handling and redirects to appropriate pages, enhancing the user experience.
+`@GetMapping("/admin/categories/update/{id}")`<br> 
+`public String updateCat(@PathVariable int id, Model model) { `<br> 
+   ` Optional<Category> category `
+
 
 
 ## Coding Standards (HTML):
