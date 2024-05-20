@@ -10,3 +10,19 @@ Link: [Using JavaDoc By IntellijIDEA Generator](https://youtu.be/fAQB556HtiI?si=
 ## Source Code Documentation Example:
 ### 
 Source Code:
+
+Index.html File Where Admin Controller
+
+![01Capture](https://github.com/Saaaaakibhai/Cse327-Team05/assets/69164727/6e76b407-95fe-4440-a7fa-2c8eec2b5d9e)
+
+Shows The Class Name As well all the uses of method
+
+![02Capture](https://github.com/Saaaaakibhai/Cse327-Team05/assets/69164727/58de8a84-a9e4-4bde-b856-c831543d78a4)
+
+Here get category ,get category added product all the information shows here.
+
+![03Capture](https://github.com/Saaaaakibhai/Cse327-Team05/assets/69164727/67e7118a-e4fb-4acc-9025-0acebdbeaf6c)
+
+Here Delete category, Update category briefly describe how it works and so on
+
+![04Capture](https://github.com/Saaaaakibhai/Cse327-Team05/assets/69164727/0c7d1d63-cafd-4358-be3f-757c6344e880)
