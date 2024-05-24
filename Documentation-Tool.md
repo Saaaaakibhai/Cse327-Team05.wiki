@@ -39,5 +39,11 @@ Here getAuthorities, getUsername, getPassword, isAccountNonExpired methords are 
 
 <img width="1428" alt="Screenshot 2024-05-24 at 7 37 53 PM" src="https://github.com/Saaaaakibhai/Cse327-Team05/assets/115562405/b82c635f-bbfb-4192-b7cf-28dbc34c84c9">
 
+Here isAccountNonLocked, isCredentialsNonExpired, isEnabled methords are shown
+
+<img width="1366" alt="Screenshot 2024-05-24 at 7 49 30 PM" src="https://github.com/Saaaaakibhai/Cse327-Team05/assets/115562405/c2c2b832-ac90-442b-9ea0-08b9972612ec">
+
+
+
 
 
