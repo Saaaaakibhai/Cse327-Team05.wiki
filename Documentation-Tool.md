@@ -26,3 +26,7 @@ Here get category ,get category added product all the information shows here.
 Here Delete category, Update category briefly describe how it works and so on
 
 ![04Capture](https://github.com/Saaaaakibhai/Cse327-Team05/assets/69164727/0c7d1d63-cafd-4358-be3f-757c6344e880)
+
+Custom user information shows here.
+
+![05Capture](https://github.com/Saaaaakibhai/Cse327-Team05/assets/115562405/9a07c248-b643-44f2-b74c-0c38505f7de5)
