@@ -31,10 +31,13 @@ Custom user information shows here.
 
 ![05Capture](https://github.com/Saaaaakibhai/Cse327-Team05/assets/115562405/9a07c248-b643-44f2-b74c-0c38505f7de5)
 
-User information methords are shown here
+User information methord summary are shown here
 
 <img width="1432" alt="Screenshot 2024-05-24 at 7 35 29 PM" src="https://github.com/Saaaaakibhai/Cse327-Team05/assets/115562405/f6e25de3-dbc5-4239-9c43-51c007d3919d">
 
+Here getAuthorities, getUsername, getPassword, isAccountNonExpired methords are shown
+
+<img width="1428" alt="Screenshot 2024-05-24 at 7 37 53 PM" src="https://github.com/Saaaaakibhai/Cse327-Team05/assets/115562405/b82c635f-bbfb-4192-b7cf-28dbc34c84c9">
 
 
 
