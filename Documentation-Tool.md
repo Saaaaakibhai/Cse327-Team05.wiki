@@ -30,3 +30,8 @@ Here Delete category, Update category briefly describe how it works and so on
 Custom user information shows here.
 
 ![05Capture](https://github.com/Saaaaakibhai/Cse327-Team05/assets/115562405/9a07c248-b643-44f2-b74c-0c38505f7de5)
+
+User information methords are shown here
+
+![05Capture] (https://github.com/Saaaaakibhai/Cse327-Team05/assets/115562405/5f2fb781-9471-447e-9658-0d4f831b2d96)
+
