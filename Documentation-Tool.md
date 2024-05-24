@@ -33,7 +33,8 @@ Custom user information shows here.
 
 User information methords are shown here
 
-![05Capture] 
-<img width="1440" alt="Screenshot 2024-05-24 at 7 31 08 PM" src="https://github.com/Saaaaakibhai/Cse327-Team05/assets/115562405/b972eafc-8f9e-430f-a38a-9ba9322b3286">
+![06Capture] (https://github.com/Saaaaakibhai/Cse327-Team05/assets/115562405/856671c6-db5a-424a-9501-1cc9a5d81f28)
+
+
 
 
